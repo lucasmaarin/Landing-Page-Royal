@@ -6,17 +6,21 @@
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#05060a">
     <title>Desenvolvimento de Aplicativos Web e Mobile | Royal</title>
-    <meta name="description" content="Da validação ao MVP em produção, a Royal desenvolve aplicativos web e mobile para transformar ideias em produtos utilizáveis.">
+    <meta name="description" content="Transforme sua ideia em um produto digital. Desenvolva seu aplicativo com a Royal ou avalie uma parceria tecnológica para seu negócio.">
     <link rel="canonical" href="https://royaldev-d41c4.web.app/apps">
     <link rel="icon" type="image/png" href="/imagens/royal_logo2.png">
     <link rel="preload" as="image" href="/imagens/royal_logo.png" fetchpriority="high">
     <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/partners-carousel.css?v=20261209-4">
+    <link rel="stylesheet" href="/automation.css?v=20261209-3">
+    <link rel="stylesheet" href="/hero-effects.css?v=20261209-5">
+    <link rel="stylesheet" href="/layout-spacing.css?v=20261209-6">
 
     <meta property="og:locale" content="pt_BR">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Royal">
     <meta property="og:title" content="Desenvolvimento de Aplicativos Web e Mobile | Royal">
-    <meta property="og:description" content="Tire sua ideia do papel com um MVP, aplicativo web ou aplicativo mobile desenvolvido pela Royal.">
+    <meta property="og:description" content="Construa seu aplicativo com a Royal: desenvolvimento sob demanda ou parceria tecnológica para projetos selecionados.">
     <meta property="og:url" content="https://royaldev-d41c4.web.app/apps">
     <meta property="og:image" content="https://royaldev-d41c4.web.app/imagens/royal_logo2.png">
     <meta property="og:image:width" content="500">
@@ -57,26 +61,74 @@
 
     <main id="conteudo" tabindex="-1">
         <div class="site-shell">
-            <section class="service-hero" aria-labelledby="hero-title">
-                <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Desenvolvimento de aplicativos</span>
+            <section class="service-hero" data-parallax-hero aria-labelledby="hero-title">
+                <div class="hero-parallax-backdrop" aria-hidden="true"></div>
+                <div data-parallax-content>
+                <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> DESENVOLVIMENTO DE APLICATIVOS</span>
                 <h1 id="hero-title">
-                    Sua ideia ainda está<br>
-                    <span class="gradient-text">só no papel?</span>
+                    Seu próximo grande passo é<br>
+                    <span class="gradient-text">construir seu próprio aplicativo.</span>
                 </h1>
-                <p class="hero-lead">Da validação ao MVP em produção, a Royal desenha, constrói e evolui apps web e mobile junto com você.</p>
-                <p class="personalized-note" data-personalized="app" role="status" aria-live="polite">Pelo que você respondeu, o gargalo está em transformar sua ideia ou processo em um produto que as pessoas possam usar.</p>
+                <p class="hero-lead">Transforme sua ideia em um produto digital ou leve seu negócio a um novo patamar. A Royal desenvolve sua estrutura tecnológica e pode se tornar parceira do seu crescimento.</p>
+                <p class="personalized-note" data-personalized="app" role="status" aria-live="polite">Com base nas suas respostas, identificamos que um aplicativo pode ser a solução mais adequada para seu negócio.</p>
                 <div class="hero-actions">
                     <a class="button button-primary" href="#contato" data-track="cta_click_whatsapp" data-whatsapp="app">
-                        Quero Tirar Meu App do Papel <span class="arrow" aria-hidden="true">→</span>
+                        Quero Construir Meu Aplicativo <span class="arrow" aria-hidden="true">→</span>
                     </a>
+                </div>
+                </div>
+            </section>
+
+            <section class="partner-section" id="parcerias" data-partner-carousel aria-labelledby="partners-title">
+                <div class="partner-header">
+                    <h2 id="partners-title">Nossos parceiros</h2>
+                    <button class="partner-toggle" type="button" data-partner-toggle aria-controls="partners-track" aria-pressed="false" hidden>
+                        <svg class="partner-pause-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"></path></svg>
+                        <svg class="partner-play-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m8 5 11 7-11 7V5Z"></path></svg>
+                        <span data-partner-toggle-label>Pausar carrossel</span>
+                    </button>
+                </div>
+                <div class="partner-viewport" role="group" aria-label="Parcerias e projetos desenvolvidos">
+                    <div class="partner-track" id="partners-track" aria-live="off">
+                        <ul class="partner-group" role="list">
+                    <li class="partner-card">
+                        <div class="partner-logo partner-logo--mobile" aria-hidden="true">
+                            <img src="/imagens/parceiros/mobile-mercado.svg" width="39" height="24" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Mobile Mercado</h3>
+                        <p>Automações, marketplaces e agentes de IA</p>
+                    </li>
+                    <li class="partner-card">
+                        <div class="partner-logo partner-logo--arllok" aria-hidden="true">
+                            <img src="/imagens/parceiros/arllok-gps.png" width="640" height="480" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Arllok GPS</h3>
+                        <p>Plataforma de rastreamento e aplicativo</p>
+                    </li>
+                    <li class="partner-card">
+                        <div class="partner-logo " aria-hidden="true">
+                            <img src="/imagens/parceiros/representante-do-reino.png" width="500" height="500" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Representante do Reino</h3>
+                        <p>Página de vendas e sites para eventos religiosos</p>
+                    </li>
+                    <li class="partner-card">
+                        <div class="partner-logo " aria-hidden="true">
+                            <img src="/imagens/parceiros/batalha-do-s.png" width="500" height="500" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Batalha do S</h3>
+                        <p>Aplicativo para jurados de batalhas de rima</p>
+                    </li>
+                        </ul>
+                    </div>
                 </div>
             </section>
 
             <section class="problem-section" id="solucoes" aria-labelledby="solutions-title">
                 <div class="section-heading">
                     <span class="pill-badge">Da ideia ao uso real</span>
-                    <h2 id="solutions-title">Boa ideia não falta. Falta quem coloque em produção.</h2>
-                    <p>Começamos pelo problema e pelo fluxo essencial, para reduzir complexidade e construir o que precisa ser validado primeiro.</p>
+                    <h2 id="solutions-title">Você traz a visão. Nós construímos a tecnologia.</h2>
+                    <p>Priorizamos o que seu produto precisa para chegar ao mercado, validar sua proposta e evoluir com seus clientes, sem investir em funcionalidades desnecessárias.</p>
                 </div>
 
                 <div class="feature-grid">
@@ -155,36 +207,42 @@
         <section class="models-section" id="modelos" aria-labelledby="models-title">
             <div class="site-shell">
                 <div class="section-heading">
-                    <span class="pill-badge">Como tirar do papel</span>
-                    <h2 id="models-title">Dois caminhos para tirar seu app do papel</h2>
-                    <p>Contrate um projeto com escopo fechado ou avalie uma parceria estratégica quando houver oportunidade real de crescimento.</p>
+                    <span class="pill-badge">Modelo de contratação</span>
+                    <h2 id="models-title">Dois caminhos para construir seu aplicativo</h2>
+                    <p>Contrate o desenvolvimento do seu aplicativo ou avalie uma parceria tecnológica para construir um negócio com potencial de crescimento.</p>
                 </div>
 
                 <div class="models-grid">
-                    <article class="model-card is-featured" data-model="parceria_estrategica" aria-labelledby="partnership-title">
-                        <span class="model-badge" data-model-badge="true">Mais Popular</span>
+                    <article class="model-card" data-model="parceria_estrategica" aria-labelledby="partnership-title">
+                        <span class="model-badge" data-model-badge="true">Parceria Estratégica</span>
+                        <div class="model-icon" aria-hidden="true">
+                            <img src="/imagens/coroa.png" width="80" height="80" alt="" loading="lazy" decoding="async">
+                        </div>
                         <h3 id="partnership-title">Parceria Estratégica</h3>
-                        <p class="model-description">Para produtos com potencial claro e pessoas dispostas a construir e evoluir o negócio.</p>
+                        <p class="model-description">Para empreendedores com uma visão de produto e potencial de crescimento.</p>
                         <ul class="model-list">
-                            <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>30–50% de desconto no desenvolvimento quando existe oportunidade real</span></li>
+                            <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>40–80% de desconto no desenvolvimento quando existe oportunidade real</span></li>
                             <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Atuação como parceiro tecnológico do negócio</span></li>
                             <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Compromisso com evolução, tração e melhoria contínua</span></li>
                             <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Risco e resultado tratados de forma alinhada</span></li>
                         </ul>
-                        <a class="button button-primary" href="#contato" data-track="cta_click_parceria" data-whatsapp="app" data-model="parceria_estrategica">Avaliar Parceria <span class="arrow" aria-hidden="true">→</span></a>
+                        <a class="button button-primary" href="https://wa.me/5511914910400" data-location="modelos" data-track="cta_click_parceria" data-whatsapp="app" data-model="parceria_estrategica">Quero Avaliar Uma Parceria <span class="arrow" aria-hidden="true">→</span></a>
                     </article>
 
-                    <article class="model-card model-common" data-model="escopo_fechado" aria-labelledby="common-title">
-                        <span class="model-badge" data-model-badge="true">Escopo Fechado</span>
+                    <article class="model-card model-common is-featured" data-model="escopo_fechado" aria-labelledby="common-title">
+                        <span class="model-badge" data-model-badge="true">Mais Popular</span>
+                        <div class="model-icon" aria-hidden="true">
+                            <img src="/imagens/codigo.svg" width="80" height="80" alt="" loading="lazy" decoding="async">
+                        </div>
                         <h3 id="common-title">Modelo Comum</h3>
-                        <p class="model-description">Para quem quer desenvolver um MVP ou aplicativo com objetivo e escopo definidos.</p>
+                        <p class="model-description">Para quem deseja lançar ou evoluir um aplicativo com escopo definido.</p>
                         <ul class="model-list">
                             <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Escopo, investimento e prazo definidos antes do início</span></li>
                             <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Aplicativo entregue com propriedade total para sua empresa</span></li>
-                            <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>MVP priorizado para colocar o fluxo essencial em uso</span></li>
+                            <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Desenvolvimento priorizado para colocar seu produto em uso</span></li>
                             <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Suporte contínuo opcional para evolução e manutenção</span></li>
                         </ul>
-                        <a class="button button-accent" href="#contato" data-track="cta_click_whatsapp" data-whatsapp="app" data-model="escopo_fechado">Solicitar Diagnóstico <span class="arrow" aria-hidden="true">→</span></a>
+                        <a class="button button-accent" href="https://wa.me/5511914910400" data-location="modelos" data-track="cta_click_whatsapp" data-whatsapp="app" data-model="escopo_fechado">Quero Desenvolver Meu App <span class="arrow" aria-hidden="true">→</span></a>
                     </article>
                 </div>
             </div>
@@ -203,9 +261,9 @@
 
         <div class="site-shell">
             <section class="cta-panel" id="contato" aria-labelledby="contact-title">
-                <h2 id="contact-title">Quanto tempo sua ideia ainda vai ficar parada por falta de execução?</h2>
+                <h2 id="contact-title">Seu próximo negócio pode começar com uma conversa.</h2>
                 <div class="hero-actions">
-                    <a class="button button-primary" href="https://wa.me/5511914910400" data-track="cta_click_whatsapp" data-whatsapp="app">Falar Sobre Meu App <span class="arrow" aria-hidden="true">→</span></a>
+                    <a class="button button-primary" href="https://wa.me/5511914910400" data-track="cta_click_whatsapp" data-whatsapp="app">Quero Falar Sobre Meu Aplicativo <span class="arrow" aria-hidden="true">→</span></a>
                     <a class="button button-secondary" href="https://wa.me/5511914910400" data-track="cta_click_parceria" data-whatsapp="app" data-model="parceria_estrategica">Avaliar Parceria Estratégica</a>
                 </div>
             </section>
@@ -223,12 +281,14 @@
                 <a href="/automacoes" data-track="cta_click_lp" data-profile="automacao">Automações</a>
                 <a href="/#quiz" data-track="quiz_start">Refazer quiz</a>
             </nav>
-            <p class="copyright">© <span data-current-year="true">2026</span> Royal. Sites, aplicativos e automações.</p>
+            <p class="copyright">© <span data-current-year="true">2026</span> Royal. Sua visão. Nossa tecnologia.</p>
         </footer>
     </div>
 
     <noscript><p class="noscript-message">O JavaScript está desativado. Você ainda pode conhecer a solução nesta página e falar com a Royal pelo WhatsApp.</p></noscript>
     <script src="/runtime-config.js"></script>
     <script type="module" src="/js/service-page.mjs"></script>
+    <script type="module" src="/js/automation-effects.mjs?v=20261209-6"></script>
+    <script type="module" src="/partners-carousel.js"></script>
 </body>
 </html>

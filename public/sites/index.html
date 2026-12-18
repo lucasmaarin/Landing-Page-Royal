@@ -6,17 +6,21 @@
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#05060a">
     <title>Sites que Convertem | Desenvolvimento de Sites | Royal</title>
-    <meta name="description" content="A Royal cria sites rápidos, focados em conversão, que apresentam sua oferta com clareza e levam o cliente até o WhatsApp.">
+    <meta name="description" content="Fortaleça sua marca e conquiste novas oportunidades com sites estratégicos da Royal, focados em conversão e crescimento.">
     <link rel="canonical" href="https://royaldev-d41c4.web.app/sites">
     <link rel="icon" type="image/png" href="/imagens/royal_logo2.png">
     <link rel="preload" as="image" href="/imagens/royal_logo.png" fetchpriority="high">
     <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/partners-carousel.css?v=20261209-4">
+    <link rel="stylesheet" href="/automation.css?v=20261209-3">
+    <link rel="stylesheet" href="/hero-effects.css?v=20261209-5">
+    <link rel="stylesheet" href="/layout-spacing.css?v=20261209-6">
 
     <meta property="og:locale" content="pt_BR">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Royal">
     <meta property="og:title" content="Sites que Convertem | Royal">
-    <meta property="og:description" content="Sites rápidos e focados em conversão para atrair, convencer e levar o cliente até o WhatsApp.">
+    <meta property="og:description" content="Transforme sua presença digital em oportunidades de negócio com sites estratégicos da Royal.">
     <meta property="og:url" content="https://royaldev-d41c4.web.app/sites">
     <meta property="og:image" content="https://royaldev-d41c4.web.app/imagens/royal_logo2.png">
     <meta property="og:image:width" content="500">
@@ -57,26 +61,74 @@
 
     <main id="conteudo" tabindex="-1">
         <div class="site-shell">
-            <section class="service-hero" aria-labelledby="hero-title">
+            <section class="service-hero" data-parallax-hero aria-labelledby="hero-title">
+                <div class="hero-parallax-backdrop" aria-hidden="true"></div>
+                <div data-parallax-content>
                 <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Desenvolvimento de sites</span>
                 <h1 id="hero-title">
-                    Seu site ainda não<br>
-                    <span class="gradient-text">vende por você?</span>
+                    Seu próximo grande passo é<br>
+                    <span class="gradient-text">fortalecer sua presença digital.</span>
                 </h1>
-                <p class="hero-lead">Site bonito que não gera contato é cartão de visita caro. A Royal cria sites rápidos, focados em conversão, que atraem, convencem e levam o visitante ao WhatsApp.</p>
-                <p class="personalized-note" data-personalized="site" role="status" aria-live="polite">Pelo que você respondeu, o gargalo está em transformar presença digital em novas conversas.</p>
+                <p class="hero-lead">Conquiste a confiança de novos clientes e transforme sua presença digital em oportunidades de negócio. A Royal desenvolve sites focados em conversão e, em projetos selecionados, pode se tornar sua parceira tecnológica.</p>
+                <p class="personalized-note" data-personalized="site" role="status" aria-live="polite">Com base nas suas respostas, um site estratégico pode ser o caminho mais adequado para fortalecer sua marca e conquistar novos clientes.</p>
                 <div class="hero-actions">
                     <a class="button button-primary" href="#contato" data-track="cta_click_whatsapp" data-whatsapp="site">
-                        Quero Um Site Que Converta <span class="arrow" aria-hidden="true">→</span>
+                        Quero Construir Meu Site <span class="arrow" aria-hidden="true">→</span>
                     </a>
+                </div>
+                </div>
+            </section>
+
+            <section class="partner-section" id="parcerias" data-partner-carousel aria-labelledby="partners-title">
+                <div class="partner-header">
+                    <h2 id="partners-title">Nossos parceiros</h2>
+                    <button class="partner-toggle" type="button" data-partner-toggle aria-controls="partners-track" aria-pressed="false" hidden>
+                        <svg class="partner-pause-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"></path></svg>
+                        <svg class="partner-play-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m8 5 11 7-11 7V5Z"></path></svg>
+                        <span data-partner-toggle-label>Pausar carrossel</span>
+                    </button>
+                </div>
+                <div class="partner-viewport" role="group" aria-label="Parcerias e projetos desenvolvidos">
+                    <div class="partner-track" id="partners-track" aria-live="off">
+                        <ul class="partner-group" role="list">
+                    <li class="partner-card">
+                        <div class="partner-logo partner-logo--mobile" aria-hidden="true">
+                            <img src="/imagens/parceiros/mobile-mercado.svg" width="39" height="24" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Mobile Mercado</h3>
+                        <p>Automações, marketplaces e agentes de IA</p>
+                    </li>
+                    <li class="partner-card">
+                        <div class="partner-logo partner-logo--arllok" aria-hidden="true">
+                            <img src="/imagens/parceiros/arllok-gps.png" width="640" height="480" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Arllok GPS</h3>
+                        <p>Plataforma de rastreamento e aplicativo</p>
+                    </li>
+                    <li class="partner-card">
+                        <div class="partner-logo " aria-hidden="true">
+                            <img src="/imagens/parceiros/representante-do-reino.png" width="500" height="500" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Representante do Reino</h3>
+                        <p>Página de vendas e sites para eventos religiosos</p>
+                    </li>
+                    <li class="partner-card">
+                        <div class="partner-logo " aria-hidden="true">
+                            <img src="/imagens/parceiros/batalha-do-s.png" width="500" height="500" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <h3>Batalha do S</h3>
+                        <p>Aplicativo para jurados de batalhas de rima</p>
+                    </li>
+                        </ul>
+                    </div>
                 </div>
             </section>
 
             <section class="problem-section" id="solucoes" aria-labelledby="solutions-title">
                 <div class="section-heading">
                     <span class="pill-badge">Sites com objetivo</span>
-                    <h2 id="solutions-title">O problema não é ter site. É ter um site que não trabalha.</h2>
-                    <p>Se o visitante não entende rápido o que você oferece e como avançar, a oportunidade vai embora. Cada seção precisa conduzir à próxima ação.</p>
+                    <h2 id="solutions-title">Transforme sua presença digital em uma vantagem competitiva.</h2>
+                    <p>Da primeira impressão ao contato comercial, construímos uma experiência que apresenta sua oferta com clareza e facilita a decisão do cliente.</p>
                 </div>
 
                 <div class="feature-grid">
@@ -157,27 +209,33 @@
         <section class="models-section" id="modelos" aria-labelledby="models-title">
             <div class="site-shell">
                 <div class="section-heading">
-                    <span class="pill-badge">Como trabalhar com a Royal</span>
-                    <h2 id="models-title">Dois caminhos para colocar seu site no ar</h2>
+                    <span class="pill-badge">Modelo de contratação</span>
+                    <h2 id="models-title">Dois caminhos para fortalecer sua presença digital</h2>
                     <p>Contrate um projeto com escopo fechado ou avalie uma parceria estratégica quando houver oportunidade real de crescimento.</p>
                 </div>
 
                 <div class="models-grid">
                     <article class="model-card" data-model="parceria_estrategica" aria-labelledby="partnership-title">
                         <span class="model-badge" data-model-badge="true">Parceria Estratégica</span>
+                        <div class="model-icon" aria-hidden="true">
+                            <img src="/imagens/coroa.png" width="80" height="80" alt="" loading="lazy" decoding="async">
+                        </div>
                         <h3 id="partnership-title">Parceria Estratégica</h3>
                         <p class="model-description">Para negócios com potencial claro e vontade de crescer com tecnologia.</p>
                         <ul class="model-list">
-                            <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>30–50% de desconto no desenvolvimento quando existe oportunidade real</span></li>
+                            <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>40–80% de desconto no desenvolvimento quando existe oportunidade real</span></li>
                             <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Atuação como parceiro tecnológico do negócio</span></li>
                             <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Compromisso com evolução, tração e melhoria contínua</span></li>
                             <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Risco e resultado tratados de forma alinhada</span></li>
                         </ul>
-                        <a class="button button-primary" href="#contato" data-track="cta_click_parceria" data-whatsapp="site" data-model="parceria_estrategica">Avaliar Parceria <span class="arrow" aria-hidden="true">→</span></a>
+                        <a class="button button-primary" href="#contato" data-track="cta_click_parceria" data-whatsapp="site" data-model="parceria_estrategica">Quero Avaliar Uma Parceria <span class="arrow" aria-hidden="true">→</span></a>
                     </article>
 
                     <article class="model-card model-common is-featured" data-model="escopo_fechado" aria-labelledby="common-title">
                         <span class="model-badge" data-model-badge="true">Mais Popular</span>
+                        <div class="model-icon" aria-hidden="true">
+                            <img src="/imagens/codigo.svg" width="80" height="80" alt="" loading="lazy" decoding="async">
+                        </div>
                         <h3 id="common-title">Modelo Comum</h3>
                         <p class="model-description">Para empresas que querem colocar no ar um site com objetivo e escopo definidos.</p>
                         <ul class="model-list">
@@ -186,7 +244,7 @@
                             <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Entrega focada em apresentar sua oferta e conduzir ao contato</span></li>
                             <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 4 4L19 6"></path></svg></span><span>Manutenção e evolução opcionais após a publicação</span></li>
                         </ul>
-                        <a class="button button-accent" href="#contato" data-track="cta_click_whatsapp" data-whatsapp="site" data-model="escopo_fechado">Solicitar Diagnóstico <span class="arrow" aria-hidden="true">→</span></a>
+                        <a class="button button-accent" href="#contato" data-track="cta_click_whatsapp" data-whatsapp="site" data-model="escopo_fechado">Quero Desenvolver Meu Site <span class="arrow" aria-hidden="true">→</span></a>
                     </article>
                 </div>
             </div>
@@ -205,9 +263,9 @@
 
         <div class="site-shell">
             <section class="cta-panel" id="contato" aria-labelledby="contact-title">
-                <h2 id="contact-title">Quantas oportunidades seu site ainda vai perder antes de começar a trabalhar por você?</h2>
+                <h2 id="contact-title">Sua próxima oportunidade de negócio pode começar com um site.</h2>
                 <div class="hero-actions">
-                    <a class="button button-primary" href="https://wa.me/5511914910400" data-track="cta_click_whatsapp" data-whatsapp="site">Falar Sobre Meu Site <span class="arrow" aria-hidden="true">→</span></a>
+                    <a class="button button-primary" href="https://wa.me/5511914910400" data-track="cta_click_whatsapp" data-whatsapp="site">Quero Construir Meu Site <span class="arrow" aria-hidden="true">→</span></a>
                     <a class="button button-secondary" href="https://wa.me/5511914910400" data-track="cta_click_parceria" data-whatsapp="site" data-model="parceria_estrategica">Avaliar Parceria Estratégica</a>
                 </div>
             </section>
@@ -232,5 +290,7 @@
     <noscript><p class="noscript-message">O JavaScript está desativado. Você ainda pode conhecer a solução nesta página e falar com a Royal pelo WhatsApp.</p></noscript>
     <script src="/runtime-config.js"></script>
     <script type="module" src="/js/service-page.mjs"></script>
+    <script type="module" src="/js/automation-effects.mjs?v=20261209-6"></script>
+    <script type="module" src="/partners-carousel.js"></script>
 </body>
 </html>

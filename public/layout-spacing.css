@@ -1,0 +1,118 @@
+/* Ritmo vertical Royal: a mesma escala 4/8, sem alterar cores ou tipografia. */
+:root {
+    --layout-hero-start: var(--space-24, 6rem);
+    --layout-hero-end: var(--space-24, 6rem);
+    --layout-section: var(--space-24, 6rem);
+    --layout-section-compact: var(--space-20, 5rem);
+    --layout-heading-gap: var(--space-16, 4rem);
+    --layout-copy-gap: var(--space-6, 1.5rem);
+    --layout-cta-gap: var(--space-10, 2.5rem);
+    --layout-card-pad: var(--space-10, 2.5rem);
+    --layout-model-pad: var(--space-14, 3.5rem);
+    --layout-quiz-pad: var(--space-14, 3.5rem);
+    --layout-small-card-pad: var(--space-8, 2rem);
+    --layout-control-pad: var(--space-6, 1.5rem);
+    --layout-footer-pad: var(--space-16, 4rem);
+    --layout-cta-pad: calc(var(--space-24, 6rem) + var(--space-4, 1rem));
+    --hero-parallax-gap: var(--space-16, 4rem);
+}
+
+/* O quiz em andamento mantém sua abertura compacta e o foco na pergunta. */
+.quiz-hero:not(.is-collapsed),
+.service-hero,
+.automation-landing .hero {
+    padding-top: var(--layout-hero-start);
+    padding-bottom: var(--layout-hero-end);
+}
+.quiz-hero .eyebrow,
+.service-hero .eyebrow { margin-bottom: var(--layout-small-card-pad); }
+.hero-lead { margin-top: var(--layout-copy-gap); }
+.hero-actions,
+.cta-panel .hero-actions { margin-top: var(--layout-cta-gap); }
+.automation-landing .hero-copy-note { margin-top: var(--layout-copy-gap); }
+.automation-landing .automation-flow {
+    margin-top: var(--space-12, 3rem);
+    padding-block: var(--layout-small-card-pad);
+}
+
+.services-overview,
+.problem-section,
+.models-section,
+.stats-section,
+.automation-landing .stats,
+.automation-landing .portfolio,
+.automation-landing .automation-section { padding-block: var(--layout-section); }
+.automation-landing .features {
+    padding-top: var(--layout-section);
+    padding-bottom: max(120px, var(--layout-section));
+}
+.partner-section { padding-block: var(--layout-section-compact); }
+.partner-header { margin-bottom: var(--layout-cta-gap); }
+.section-heading,
+.automation-section .automation-heading { margin-bottom: var(--layout-heading-gap); }
+.automation-landing .section-title { margin-bottom: max(60px, var(--layout-heading-gap)); }
+.section-heading p,
+.automation-heading > p { margin-top: var(--layout-copy-gap); }
+
+.quiz-card { padding-block: var(--layout-quiz-pad); }
+.service-card,
+.feature-card,
+.stat-card,
+.stat-item { padding-block: var(--layout-card-pad); }
+.automation-landing .features .feature-card { padding-block: max(36px, var(--layout-card-pad)); }
+.model-card { padding-block: var(--layout-model-pad); }
+.partner-section .partner-card { padding-block: var(--layout-small-card-pad); }
+.automation-process li { padding-block: var(--layout-card-pad); }
+.automation-faq summary { padding-block: var(--layout-control-pad); }
+.automation-faq details > div { padding-bottom: var(--layout-control-pad); }
+
+.cta-panel {
+    margin-block: var(--layout-section);
+    padding-block: var(--layout-cta-pad);
+}
+.automation-landing .cta-final {
+    margin-block: var(--layout-section);
+    padding-block: max(100px, var(--layout-cta-pad));
+}
+.site-footer {
+    margin-top: var(--layout-section-compact);
+    padding-block: var(--layout-footer-pad);
+}
+.automation-landing footer:not(.site-footer) {
+    margin-top: max(80px, var(--layout-section-compact));
+    padding-block: var(--layout-footer-pad);
+}
+
+@media (max-width: 1100px) {
+    :root {
+        --layout-hero-start: var(--space-20, 5rem);
+        --layout-hero-end: var(--space-20, 5rem);
+        --layout-section: var(--space-20, 5rem);
+        --layout-section-compact: var(--space-16, 4rem);
+        --layout-heading-gap: var(--space-12, 3rem);
+        --layout-card-pad: var(--space-8, 2rem);
+        --layout-model-pad: var(--space-12, 3rem);
+        --layout-quiz-pad: var(--space-12, 3rem);
+        --layout-footer-pad: var(--space-14, 3.5rem);
+        --layout-cta-pad: var(--space-24, 6rem);
+        --hero-parallax-gap: var(--space-14, 3.5rem);
+    }
+}
+@media (max-width: 720px) {
+    :root {
+        --layout-hero-start: var(--space-16, 4rem);
+        --layout-hero-end: var(--space-16, 4rem);
+        --layout-section: var(--space-16, 4rem);
+        --layout-section-compact: var(--space-14, 3.5rem);
+        --layout-cta-gap: var(--space-8, 2rem);
+        --layout-model-pad: var(--space-8, 2rem);
+        --layout-quiz-pad: var(--space-8, 2rem);
+        --layout-small-card-pad: var(--space-6, 1.5rem);
+        --layout-control-pad: var(--space-5, 1.25rem);
+        --layout-footer-pad: var(--space-12, 3rem);
+        --layout-cta-pad: var(--space-16, 4rem);
+        --hero-parallax-gap: var(--space-12, 3rem);
+    }
+    .automation-landing .features { padding-bottom: var(--layout-section); }
+    .automation-landing .cta-final { padding-block: var(--layout-cta-pad); }
+}

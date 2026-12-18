@@ -1,0 +1,122 @@
+/* Refinamentos da LP: cores, fonte e escala vêm dos tokens Royal existentes. */
+.automation-landing {
+    --radius-md: .75rem;
+    --radius-xl: 1.25rem;
+    --touch-target: 48px;
+}
+.automation-landing .models-grid .model-icon {
+    align-self: flex-start;
+    margin: 1.5rem 0 0;
+    filter: drop-shadow(0 0 15px rgba(107, 192, 71, .5));
+}
+.automation-landing .models-grid .model-icon img {
+    display: block;
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+.automation-landing .hero-copy-note {
+    max-width: 42rem;
+    margin: 1rem auto 0;
+    color: var(--text-secondary);
+    font-size: .875rem;
+    line-height: 1.65;
+}
+.automation-landing .automation-flow {
+    width: min(100%, 51rem);
+    margin: 2rem auto 0;
+    padding: 1.25rem;
+    border: 1px solid var(--border-medium);
+    border-radius: var(--radius-xl);
+    background: var(--bg-secondary);
+    text-align: left;
+}
+.automation-flow > p {
+    margin: 0 0 1rem;
+    color: var(--text-muted);
+    font-size: .875rem;
+}
+.automation-flow ol {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.automation-flow li { position: relative; min-width: 0; }
+.automation-flow li + li::before {
+    content: '';
+    position: absolute;
+    top: 1.2rem;
+    left: -.85rem;
+    width: .35rem;
+    height: .35rem;
+    border-top: 1px solid var(--royal-green-light);
+    border-right: 1px solid var(--royal-green-light);
+    transform: rotate(45deg);
+}
+.automation-flow .flow-number {
+    display: block;
+    margin-bottom: .5rem;
+    color: var(--royal-green-light);
+    font-size: .75rem;
+    font-weight: 700;
+}
+.automation-flow strong { display: block; font-size: 1rem; line-height: 1.4; }
+.automation-flow li p { margin: .5rem 0 0; color: var(--text-secondary); font-size: .875rem; line-height: 1.6; }
+.automation-landing .automation-section { padding: 4rem 0; }
+.automation-section .automation-heading { max-width: 47.5rem; margin: 0 auto 2rem; text-align: center; }
+.automation-section h2 { margin: 0; font-size: clamp(1.85rem, 4vw, 2.75rem); line-height: 1.18; letter-spacing: -.035em; }
+.automation-heading > p { margin: 1rem 0 0; color: var(--text-secondary); line-height: 1.65; }
+.automation-process {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.automation-process li {
+    min-width: 0;
+    padding: 1.5rem;
+    border-top: 1px solid var(--border-medium);
+    text-align: left;
+}
+.automation-process .step-number { color: var(--royal-green-light); font-size: 1.5rem; font-weight: 800; }
+.automation-process h3 { margin: 1rem 0 .75rem; font-size: 1.25rem; line-height: 1.4; }
+.automation-process p { margin: 0; color: var(--text-secondary); line-height: 1.65; }
+.automation-faq { max-width: 55rem; margin-inline: auto; }
+.automation-faq details { margin-bottom: .75rem; border: 1px solid var(--border-medium); border-radius: var(--radius-md); background: var(--bg-card); }
+.automation-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--touch-target); padding: 1.25rem; color: var(--text-primary); font-weight: 700; line-height: 1.5; list-style: none; cursor: pointer; }
+.automation-faq summary::-webkit-details-marker { display: none; }
+.automation-faq summary::after { content: '+'; flex: none; color: var(--royal-green-light); font-size: 1.5rem; line-height: 1; }
+.automation-faq details[open] summary::after { content: '−'; }
+.automation-faq details[open] { border-color: var(--royal-green); }
+.automation-faq details > div { padding: 0 1.25rem 1.25rem; }
+.automation-faq p { margin: 0; color: var(--text-secondary); line-height: 1.7; }
+.automation-landing .cta-description { max-width: 43rem; margin: 1.25rem auto 0; color: var(--text-secondary); line-height: 1.65; }
+.automation-landing .cta-secondary-link { display: inline-flex; align-items: center; justify-content: center; min-height: var(--touch-target); margin-top: 1rem; padding: .5rem; color: var(--text-secondary); font-size: .875rem; text-underline-offset: .25em; }
+.automation-landing .gradient-text,
+.automation-landing .stat-number {
+    /* O verde mais escuro do gradiente original falhava no fundo dark. */
+    background-image: linear-gradient(90deg, var(--royal-green), var(--royal-green-light));
+}
+.automation-landing .model-context { margin: 1.5rem 0 0; font-size: .875rem; color: var(--text-secondary); line-height: 1.65; }
+@media (max-width: 720px) {
+    .automation-landing .hero-copy-note { margin-left: 0; }
+    .automation-flow ol,
+    .automation-process { grid-template-columns: 1fr; }
+    .automation-flow li { display: grid; grid-template-columns: 2rem 1fr; gap: 0 .5rem; }
+    .automation-flow .flow-number { grid-row: 1 / 3; padding-top: .125rem; }
+    .automation-flow li p { grid-column: 2; }
+    .automation-flow li + li::before { display: none; }
+    .automation-section .automation-heading { text-align: left; }
+    .automation-landing .automation-section { padding-block: 3rem; }
+    .automation-process li { padding: 1.25rem 0; }
+}
+@media (forced-colors: active) {
+    .automation-landing .gradient-text,
+    .automation-landing .stat-number { background: none; -webkit-text-fill-color: currentColor; }
+    .automation-faq details { border-color: CanvasText; }
+}

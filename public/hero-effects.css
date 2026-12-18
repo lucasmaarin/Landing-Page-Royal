@@ -1,0 +1,36 @@
+/* Conteúdo com paralaxe real; fundo e seções permanecem no fluxo normal. */
+[data-parallax-hero] {
+    position: relative;
+    isolation: isolate;
+    --hero-parallax-rate: .3;
+}
+[data-parallax-content] {
+    display: inherit;
+    justify-items: inherit;
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+.hero-parallax-backdrop {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: clip;
+    pointer-events: none;
+}
+.hero-parallax-backdrop::before {
+    content: '';
+    position: absolute;
+    inset: -20% 0;
+    background: radial-gradient(circle at 50% 30%, rgba(107, 192, 71, .2), transparent 70%);
+    opacity: .6;
+}
+@media (max-width: 768px) {
+    [data-parallax-hero] { --hero-parallax-rate: .18; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    [data-parallax-content] {
+        transform: translate3d(0, var(--hero-parallax-offset, 0px), 0);
+    }
+    [data-parallax-content]:has(:focus-visible) { transform: none; }
+}

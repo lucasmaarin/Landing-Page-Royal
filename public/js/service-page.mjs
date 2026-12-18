@@ -1,6 +1,6 @@
 import { track } from './tracking.mjs';
 import { carregarEstadoQuiz } from './quiz-storage.mjs';
-import { abrirWhatsApp, criarMensagemQuiz, mensagemServico } from './whatsapp.mjs';
+import { criarWhatsAppUrl, criarMensagemQuiz, mensagemServico } from './whatsapp.mjs';
 import { PERGUNTAS } from './quiz-config.mjs';
 
 const service = document.body.dataset.service;
@@ -73,9 +73,13 @@ function getWhatsAppMessage(model) {
 }
 
 document.querySelectorAll('[data-whatsapp]').forEach((element) => {
-    element.addEventListener('click', (event) => {
-        event.preventDefault();
-        const model = element.dataset.model || 'diagnostico';
+    const model = element.dataset.model || 'diagnostico';
+    element.href = criarWhatsAppUrl(getWhatsAppMessage(model));
+    element.target = '_blank';
+    element.rel = 'noopener noreferrer';
+
+    // A navegação fica a cargo do link nativo, inclusive com Ctrl/Cmd+clique.
+    element.addEventListener('click', () => {
         const eventName = model === 'parceria_estrategica' ? 'cta_click_parceria' : 'cta_click_whatsapp';
 
         track(eventName, {
@@ -84,7 +88,6 @@ document.querySelectorAll('[data-whatsapp]').forEach((element) => {
             origem: fromQuiz ? 'quiz' : 'direto'
         });
 
-        abrirWhatsApp(getWhatsAppMessage(model));
     });
 });
 

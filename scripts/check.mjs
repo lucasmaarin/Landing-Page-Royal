@@ -34,6 +34,7 @@ for (const file of javascriptFiles) {
 }
 
 const htmlFiles = sourceFiles.filter((file) => extname(file) === '.html');
+htmlFiles.push('versions/automacoes/public/index.html');
 
 for (const file of htmlFiles) {
     const html = await readFile(file, 'utf8');
